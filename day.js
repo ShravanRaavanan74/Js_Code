@@ -1,0 +1,40 @@
+// console.log(12);
+// let arr = [3,4,6,2];
+
+// let z=100;
+// let x=99;
+// x++
+// console.log(x);
+// let str = ["S,h,r,a,v,a,n"];
+// // console.log(str.split("").reverse().join());
+// console.log(str.sort());
+
+// let age = 28;
+// if(age>=28){
+//     console.log("adult");
+    
+// }
+
+// let obj = {
+//     Name :"Shravan",
+//     Id : 369,
+//     Work : "QC",
+
+// }
+// for(int in obj){
+//     console.log(int)
+//     console.log(obj[int]
+        
+//     )
+// }
+ class room {
+    table(){
+        console.log("Universe")
+    }
+    car(){
+        console.log("Audi R8")
+    }
+ }
+ const shrava = new room ();
+ shrava.table()
+ shrava.car()
