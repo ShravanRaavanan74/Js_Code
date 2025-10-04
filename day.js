@@ -39,3 +39,18 @@ for(int in obj){
  const shrava = new room ();
  shrava.table()
  shrava.car()
+ //(---------------------------------------------------------)
+ console.log("Amanemiratespilot@1998");
+ const w = 10;
+ let q = 11;
+ var r = 22;
+
+ //Conflict
+ console.log("madam");
+
+
+
+ "Error"
+ "with"
+ "conflict"
+ 
