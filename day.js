@@ -1,8 +1,7 @@
 console.log(12);
 let arr = [3,4,6,2];
 
-let z=100;
-let x=99;
+
 x++
 console.log(x);
 let str = ["S,h,r,a,v,a,n"];
@@ -54,4 +53,10 @@ for(int in obj){
  "with"
  "conflict"
  Console.log("Checking");
+// let q=1;
+console.log(q);
+
+ejhfgjha
+jhfjsehb
+uidca
  
